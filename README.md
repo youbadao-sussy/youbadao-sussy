@@ -1,7 +1,7 @@
 # My GitHub Document
 ## Profile
-* name: Y²
-* age: 17
+* Name: Y²
+* Age: 17
 * Locale: Japanese
 * Using Programming Language
   * Rust
@@ -9,7 +9,7 @@
   * C++
   * C#
   * GDScript
-  * TypeScript
+  * JavaScript / TypeScript
 
 ## My GitHub Organizations
 * nodalyx
@@ -22,7 +22,7 @@
 ## My Projects
 * 2D/3D Game Engine
 * NOXY STUDIO - All in one IDE.
-* Friday Night Funkin Mods/Engine
+* Friday Night Funkin Mods / Engines
   * Horizon Engine
   * Flux Engine
   * VS IMPOSTOR Zside
