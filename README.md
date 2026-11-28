@@ -4,28 +4,30 @@
 * age: 17
 * Locale: Japanese
 * Using Programming Language
-  * Haxe (Almost Stuff)
+  * Rust
+  * Haxe
   * C++
   * C#
   * GDScript
   * TypeScript
 
-
 ## My GitHub Organizations
 * nodalyx
-  * The IT Developer Team
+  * The IT Developer's Team
 * Horizon Solidarity
   * Friday Night Funkin' Horizon Engine Developer Team
 * The Funkin Zside Team
   * Friday Night Funkin' Zside Developer Team
 
 ## My Projects
-* Haxe 2D/3D Game Engine
-* Haxe Software IDE
+* 2D/3D Game Engine
+* NOXY STUDIO - All in one IDE.
 * Friday Night Funkin Mods/Engine
   * Horizon Engine
+  * Flux Engine
   * VS IMPOSTOR Zside
   * Vs.OCstorms
+* 淵源 - An Application Development Platform.
 
 <!---
 youbadao-sussy/youbadao-sussy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
